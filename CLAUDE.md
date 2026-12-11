@@ -14,13 +14,15 @@ Full rationale for each rule: `docs/` in the web-design-system repo.
 
 ## Visual rules
 
-- Two typefaces maximum: a sans for everything, an optional serif or display face for whole standalone lines (a quote, a big number). Never mix two typefaces inside one sentence. Emphasis inside a headline is color, not a font swap.
+- Two typefaces maximum: a sans for everything, an optional serif or display face for whole standalone lines (a quote, a big number). Never mix two typefaces inside one sentence. No single-word emphasis: don't accent one word or phrase of a headline with another color, italic, bold or a gradient.
 - No monospace font unless the brand explicitly includes one.
 - One primary color for CTAs and links. One accent color, used as a single focal point per section. Headlines and the primary CTA are never in the accent.
 - Accent text must pass WCAG AA (4.5:1) against its background. Darken it for text if needed.
-- Dark surfaces are near-black, not saturated navy, unless the brand says otherwise.
-- One radius token for all UI (buttons, cards, tabs, inputs, header). Small chips may use one step smaller. Decorative blobs are the only exception.
-- Every hand-built card, bubble or chip gets a soft ambient shadow (around `0 2px 14px rgb(0 0 0 / 0.10)`).
+- No all-caps eyebrows by default. A label goes above a block only when it carries real information, in sentence case.
+- Black is black: true black (`#000`) or a deliberate brand dark, never a tinted near-black (`#111`, `#0C0F12`) standing in for black, never saturated navy.
+- Radius follows hierarchy: a small scale assigned by role (controls, cards, large panels), consistent within each role. Never one radius on everything.
+- Shadow means elevation: only on floating elements (menus, popovers, floating nav). In-flow cards use a hairline border or surface tint. Don't chop content into identical rounded cards.
+- Avoid the template defaults in `docs/02-visual-rules.md` (adapted from Anthropic's [`frontend-design` skill](https://github.com/anthropics/skills/tree/main/skills/frontend-design)).
 - Backgrounds are plain. No dot grids, hairline patterns or noise unless the brand asks for them.
 - Lock the page to one theme (light or dark). Don't mix themed sections at random.
 - Line charts are smooth curves (Catmull-Rom to cubic Bézier), never straight segments with rounded joins.

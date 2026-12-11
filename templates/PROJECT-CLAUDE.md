@@ -36,7 +36,7 @@ Source of truth: `<path to globals.css>`. No ad-hoc values in components.
 | background | | page |
 | muted-foreground | | secondary text (must pass AA) |
 | hairline | | borders |
-| radius | | everything |
+| radius-sm / radius / radius-lg | | controls / cards / large panels |
 
 ## 4. Typography
 
