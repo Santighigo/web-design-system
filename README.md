@@ -49,13 +49,17 @@ Read the docs in order. `01-process.md` is the spine; everything else is referen
 1. **Look at real references before you build.** Reading a description of a style is not the same as matching a rendered example.
 2. **Two typefaces, maximum.** One sentence, one typeface. Never mix them mid-line.
 3. **One primary color, one accent.** The accent is a single focal point per section, never a fill.
-4. **Every corner the same radius.** Every hand-built card gets a soft ambient shadow.
+4. **No template defaults.** Radius follows hierarchy, shadows only mean elevation, no single-word headline accents, no all-caps eyebrows, black is black.
 5. **One primary CTA, same label everywhere.** Header, hero and every closing block say the exact same thing.
 6. **Never invent proof.** No fake metrics, clients, testimonials or team members. Unverified numbers render as scope or not at all.
 7. **Don't promise what you don't always do.** Cut the line before you ship a promise you might break.
 8. **Speak the customer's words, not your stack.** Nobody hiring you cares which framework you used.
 9. **Above-the-fold content never waits for an animation.** Every animation ends in a static, readable state and respects reduced motion.
 10. **Decisions get written down so they aren't reopened.** Reverted experiments get logged too, with the reason.
+
+## Credits
+
+The template-defaults rules in `docs/02-visual-rules.md` are adapted from Anthropic's [`frontend-design` skill](https://github.com/anthropics/skills/tree/main/skills/frontend-design) (Apache 2.0), condensed and reworded. That skill also changed four rules here: no single-word headline accents, no all-caps eyebrows by default, radius by hierarchy with shadows only for elevation, and true black instead of a tinted near-black.
 
 ## License
 

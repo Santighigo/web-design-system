@@ -12,12 +12,13 @@ Run this on every hand-built graphic (chart, card, chat bubble, badge, diagram, 
 
 - [ ] Lines through data are smooth curves, not straight segments with round joins.
 - [ ] No CSS border-triangle tails. Real SVG paths, or no tail.
-- [ ] Radius matches the token.
+- [ ] Radius matches the role's token (controls, cards, panels).
 - [ ] Proportions match the reference (padding, icon size relative to text, stroke weight).
 
 ## Surface
 
-- [ ] Soft ambient shadow on every floating card/chip/bubble.
+- [ ] Shadow only where the element floats; in-flow cards use a hairline or tint.
+- [ ] None of the template defaults in `docs/02` (single-word headline accent, all-caps eyebrows, identical card kit, tinted near-black).
 - [ ] Background is plain (no dot grid) unless the brand says otherwise.
 - [ ] Accent color used once, as a focal point.
 - [ ] Text inside colored surfaces has explicit colors and passes contrast.
